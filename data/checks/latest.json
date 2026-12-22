@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-21T15:09:44Z",
+ "generated": "2026-12-22T15:10:13Z",
  "latest": {
   "pravo-mordovia|russia/mordovia/acts": {
    "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-mordovia-20261221T150519Z",
+   "check_id": "ru-pravo-mordovia-20261222T150533Z",
    "commits": null,
    "corpus": "russia/mordovia/acts",
    "error": "RuntimeError: russia-mordovia-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-21T15:05:21Z",
+   "finished": "2026-12-22T15:05:35Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-mordovia",
-   "started": "2026-12-21T15:05:19Z",
+   "started": "2026-12-22T15:05:33Z",
    "unexplained": 0,
    "verify": null
   }
