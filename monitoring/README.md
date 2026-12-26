@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Mordovia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:05 UTC, Republic of Mordovia: Official Internet Portal of Legal Information (region13): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:10 UTC, Republic of Mordovia: Official Internet Portal of Legal Information (region13): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:10](checks/2026-12.md#ru-pravo-mordovia-20261226t211018z) | pravo-mordovia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:05](checks/2026-12.md#ru-pravo-mordovia-20261223t080543z) | pravo-mordovia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:11](checks/2026-12.md#ru-pravo-mordovia-20261223t051131z) | pravo-mordovia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:05](checks/2026-12.md#ru-pravo-mordovia-20261222t150533z) | pravo-mordovia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:05](checks/2026-12.md#ru-pravo-mordovia-20261222t140535z) | pravo-mordovia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:05](checks/2026-12.md#ru-pravo-mordovia-20261222t130519z) | pravo-mordovia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:40](checks/2026-11.md#ru-pravo-mordovia-20261129t054036z) | pravo-mordovia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:45](checks/2026-11.md#ru-pravo-mordovia-20261128t054556z) | pravo-mordovia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:38](checks/2026-11.md#ru-pravo-mordovia-20261127t053814z) | pravo-mordovia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:42](checks/2026-11.md#ru-pravo-mordovia-20261126t054232z) | pravo-mordovia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:16](checks/2026-11.md#ru-pravo-mordovia-20261125t061636z) | pravo-mordovia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:12](checks/2026-11.md#ru-pravo-mordovia-20261124t141256z) | pravo-mordovia | 10 | 10 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-mordovia-law/compare/7954d7015792...11aa8fb219c2) |
 
 ## Check it yourself
 
